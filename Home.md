@@ -44,7 +44,7 @@ Anything is worth trying or asking about. Contact me via the [XWord Info](https:
 
 ## How to get this handy utility
 
-Right now, I'm not making the compiled program available, so if you want to use it, you have to download and build it yourself. It's my lure to get programmers involved. The utility works fine as is, but over time, I plan to make more XWord Info components open source, and I hope to build up a community of interested developers.
+Right now, I'm not making the compiled program available, so if you want to use it, you have to download and build it yourself. It's my lure to get programmers involved. The utility works fine as is, but over time, I plan to make more XWord Info components open source, and I hope to use this project to build up a community of interested developers.
 
 I will update this wiki in the future as questions or ideas come up.
 
