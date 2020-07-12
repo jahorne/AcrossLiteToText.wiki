@@ -26,7 +26,7 @@ Across Lite cannot represent many common crossword elements such as shaded squar
 
 For details on the text file format, see the PDF available from the Help menu in Across Lite.
 
-## How can *you* help
+## How *you* can help
 
 If you care about crosswords, and you either know or would like to learn C#, this is a great project for you to work on.
 
