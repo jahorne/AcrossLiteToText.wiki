@@ -1,14 +1,12 @@
 # Welcome to the AcrossLiteToText wiki!
 
-## Crossword: Across Lite .puz to text file converter
-
 [![XWord Info](https://www.xwordinfo.com/images/logo_451x66.gif "XWord Info")](https://www.xwordinfo.com "XWord Info")
 
-------------
+## Crossword: Across Lite .puz to text file converter
 
 Since 2007, [XWord Info](https://www.xwordinfo.com/) has been parsing Across Lite .puz files from the New York Times to build up a database of historical and statistical information. It is by far the most complete and most accurate archive of NYT crossword data anywhere (including at the Times!)
 
-This .Net Core console app, written entirely in C#, is a handy command-line utility for anyone dealing with .puz files. It also demonstrates two essential functions: cracking the binary format of Across Lite, and organizing the resulting data in the correct format for a text file. That text file can then be edited and opened in Across Lite, and saved as an updated .puz file.
+This .Net Core console app, written entirely in C#, is a handy command-line utility for anyone dealing with .puz files. More importantly, it demonstrates two essential functions: cracking the binary format of Across Lite, and organizing the resulting data in the correct format for a valid text file. That text file can then be edited, opened in Across Lite, and saved as an updated .puz file.
 
 Using those functions is simple: create a Puzzle object:
 
@@ -17,6 +15,10 @@ Using those functions is simple: create a Puzzle object:
 and then output its Text:
 
 `File.WriteAllLines(textFileName, puz.Text, puz.AnsiEncoding);`
+
+## Using the command-line utility
+
+The first parameter is a file or folder to convert. The optional second parameter specifies a folder to write the text files into. You'll be prompted if parameters are not supplied.
 
 ## Some notes on Across Lite
 
@@ -32,24 +34,32 @@ If you care about crosswords, and you either know or would like to learn C#, thi
 
 There are some simple and obvious missing features. Notably, the user interface is poor. It would be great to make it more user friendly.
 
-Your code will be reviewed before it's integrated into the main branch, so be as brave as you like. There's also an automatic build that happens on the server each time you submit code, so we'll know right away if you broke the build.
-
-Perhaps you're an experienced programmer and can see better ways to accomplish the core features. Submit your changes and make me look bad!
+Perhaps you're an experienced programmer and can see better ways to accomplish the core features. Submit your edits and make me look bad!
 
 Maybe there are new features you think would be great.
 
 Perhaps you want to go all out and handle encrypted (locked) Across Lite puzzles too. There is information on the web about how to decrypt them.
 
+I'll review your code before it's integrated into the main branch, so be as brave as you like. There's an automatic build that happens on the server each time you submit code, so you'll know right away if you broke the build.
+
 Anything is worth trying or asking about. Contact me via the [XWord Info](https://www.xwordinfo.com "XWord Info") home page link, and tell me your ideas.
+
+## Automated tests
+
+Where are the automated tests? So far, there aren't any. Hey, that's something else you can contribute!
 
 ## How to get this handy utility
 
-Right now, I'm not making the compiled program available, so if you want to use it, you have to download and build it yourself. It's my lure to get programmers involved. The utility works fine as is, but over time, I plan to make more XWord Info components open source, and I hope to use this project to build up a community of interested developers.
+For now, I'm not making the compiled program available, so if you want to use it, you have to download and build it yourself. It's my lure to get programmers involved. The utility works fine as is, but over time, I plan to make more XWord Info components open source, and I hope to use this project to build up a community of interested developers.
 
-I will update this wiki in the future as questions or ideas come up.
+## The Future
 
-For programmers unfamiliar with these details, I also intend to provide steps to set up the project in [Visual Studio or Visual Studio Code](https://visualstudio.microsoft.com/) so you can sync, compile, and run it on your own computer.
+I will update this wiki as questions or ideas come up.
+
+For programmers unfamiliar with [Visual Studio or Visual Studio Code](https://visualstudio.microsoft.com/), I'll provide step-by-step details so you can sync, compile, and run it on your computer. If you're on a PC or Mac, Visual Studio is probably easier, but if you're already familiar with Visual Studio Code, that's a great editor to use.
 
 Eventually, I expect to publish the binaries as well, so you won't have to build the files yourself.
+
+The rest of the future depends on you.
 
 Jim Horne
