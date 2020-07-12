@@ -62,4 +62,12 @@ Eventually, I expect to publish the binaries as well, so you won't have to build
 
 The rest of the future depends on you.
 
+## Legal Stuff
+
+**PLEASE RESPECT THE COPYRIGHTS ON PUBLISHED CROSSWORDS.**
+
+You need permission from the rights holders for most public and for all commercial uses.
+
+AcrossLiteToText is currently copyrighted by me but I will be moving it to an Open Source license soon.
+
 Jim Horne
