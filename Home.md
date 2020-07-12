@@ -22,7 +22,7 @@ The first parameter is a file or folder to convert. The optional second paramete
 
 ## Some notes on Across Lite
 
-There are some rare Across Lite .puz files that cannot be fully represented by text files alone. The intention here is that correct text files will be created for every puzzle that *does* have a possible legit text representation, even ones that, say, have some squares with both rebus and circle properties.
+There are some rare Across Lite .puz files that cannot be fully represented by text files alone. The intention here is that correct text files will be generated for every puzzle that *does* have a possible legit text representation.
 
 Across Lite cannot represent many common crossword elements such as shaded squares, italicized clues, colors, images, etc. It also cannot handle Acrostics or other non-standard forms.
 
@@ -34,11 +34,11 @@ If you care about crosswords, and you either know or would like to learn C#, thi
 
 There are some simple and obvious missing features. Notably, the user interface is poor. It would be great to make it more user friendly.
 
-Perhaps you're an experienced programmer and can see better ways to accomplish the core features. Submit your edits and make me look bad!
+Perhaps you're an experienced programmer and can see better ways to accomplish the core features.
 
-Maybe there are new features you think would be great.
+Maybe there are new features you think would be great, or you wonder why there isn't better error handling.
 
-Perhaps you want to go all out and handle encrypted (locked) Across Lite puzzles too. There is information on the web about how to decrypt them.
+Perhaps you want to go all out and parse encrypted (locked) Across Lite puzzles too. There is information on the web about how to decrypt them.
 
 I'll review your code before it's integrated into the main branch, so be as brave as you like. There's an automatic build that happens on the server each time you submit code, so you'll know right away if you broke the build.
 
@@ -50,13 +50,13 @@ Where are the automated tests? So far, there aren't any. Hey, that's something e
 
 ## How to get this handy utility
 
-For now, I'm not making the compiled program available, so if you want to use it, you have to download and build it yourself. It's my lure to get programmers involved. The utility works fine as is, but over time, I plan to make more XWord Info components open source, and I hope to use this project to build up a community of interested developers.
+For now, I'm not making the compiled program available, so if you want to use it, you have to download and build it yourself. That's my lure to get programmers involved. The utility works fine as is, but over time, I plan to make more XWord Info components open source, and I hope to use this project to build up a community of interested developers.
 
 ## The Future
 
 I will update this wiki as questions or ideas come up.
 
-For programmers unfamiliar with [Visual Studio or Visual Studio Code](https://visualstudio.microsoft.com/), I'll provide step-by-step details so you can sync, compile, and run it on your computer. If you're on a PC or Mac, Visual Studio is probably easier, but if you're already familiar with Visual Studio Code, that's a great editor to use.
+For programmers unfamiliar with [Visual Studio or Visual Studio Code](https://visualstudio.microsoft.com/), I'll provide step-by-step details so you can sync, compile, and run it on your computer. If you're on a PC or Mac, Visual Studio is probably easier, but if you're already familiar with Visual Studio Code, that's a great coding environment too.
 
 Eventually, I expect to publish the binaries as well, so you won't have to build the files yourself.
 
