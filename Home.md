@@ -46,7 +46,7 @@ Anything is worth trying or asking about. Contact me via the [XWord Info](https:
 
 Right now, I'm not making the compiled program available, so if you want to use it, you have to download and build it yourself. It's my lure to get programmers involved. The utility works fine as is, but over time, I plan to make more XWord Info components open source, and I hope to build up a community of interested developers.
 
-I will update this wiki in the future as questions or ideas come up. I'll also try to provide details on setting up the project in Visual Studio (easy) or Visual Studio Code (a little more work) so you can sync, compile, and run it on your own computer.
+I will update this wiki in the future as questions or ideas come up. I'll also try to provide details on setting up the project in [Visual Studio or Visual Studio Code](https://visualstudio.microsoft.com/) so you can sync, compile, and run it on your own computer.
 
 Eventually, I expect to publish the binaries as well, so you won't have to build the files yourself.
 
