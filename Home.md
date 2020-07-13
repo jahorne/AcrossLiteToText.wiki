@@ -10,7 +10,7 @@ This .Net Core console app, written entirely in C#, is a handy command-line util
 
 Using those functions is simple: create a Puzzle object:
 
-`Puzzle puz = new Puzzle(File.ReadAllBytes(file.FullName));`
+`Puzzle puz = new Puzzle(File.ReadAllBytes(puzFile.FullName));`
 
 and then output its Text:
 
@@ -56,7 +56,7 @@ For now, I'm not making the compiled program available, so if you want to use it
 
 I will update this wiki as questions or ideas come up.
 
-For programmers unfamiliar with [Visual Studio or Visual Studio Code](https://visualstudio.microsoft.com/), I'll provide step-by-step details so you can sync, compile, and run it on your computer. If you're on a PC or Mac, Visual Studio is probably easier, but if you're already familiar with Visual Studio Code, that's a great coding environment too.
+For programmers unfamiliar with [Visual Studio or Visual Studio Code](https://visualstudio.microsoft.com/), I'll provide step-by-step details so you can sync, compile, and run it on your computer. If you're on a PC or Mac, Visual Studio is probably easier, but if you're already familiar with Visual Studio Code, that's a great coding environment too. Otherwise, use whatever editor you like. (Separate installation of the [.Net Core runtime](https://dotnet.microsoft.com/download/dotnet-core/3.1 ".Net Core runtime") may be required.)
 
 Eventually, I expect to publish the binaries as well, so you won't have to build the files yourself.
 
