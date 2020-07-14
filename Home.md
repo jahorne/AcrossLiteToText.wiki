@@ -26,7 +26,7 @@ There are some rare Across Lite .puz files that cannot be fully represented by t
 
 Across Lite cannot represent many common crossword elements such as shaded squares, italicized clues, colors, images, etc. It also cannot handle Acrostics or other non-standard forms.
 
-For details on the text file format, see the PDF available from the Help menu in Across Lite.
+Here's the [official LitSoft documentation](https://www.litsoft.com/across/docs/AcrossTextFormat.pdf) on the Across Lite text format.
 
 ## How *you* can help
 
