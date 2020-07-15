@@ -28,6 +28,8 @@ Across Lite cannot represent many common crossword elements such as shaded squar
 
 Here's the [official LitSoft documentation](https://www.litsoft.com/across/docs/AcrossTextFormat.pdf) on the Across Lite text format.
 
+There is some [useful documentation here](https://code.google.com/archive/p/puz/wikis/FileFormat.wiki) about the Across Lite binary format. I can't vouch for its accuracy. Logic in the code here is derived from direct examination of the binary files.
+
 ## How *you* can help
 
 If you care about crosswords, and you either know or would like to learn C#, this is a great project for you to participate in. Create a branch, make your edits, and submit a pull request.
