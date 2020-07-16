@@ -1,6 +1,6 @@
 # Welcome to the AcrossLiteToText wiki!
 
-[![XWord Info](https://www.xwordinfo.com/images/logo_451x66.gif "XWord Info")](https://www.xwordinfo.com "XWord Info")
+[![XWord Info](https://www.xwordinfo.com/images/XwiSocial.jpg "XWord Info")](https://www.xwordinfo.com "XWord Info")
 
 ## Crossword: Across Lite .puz to text file converter
 
