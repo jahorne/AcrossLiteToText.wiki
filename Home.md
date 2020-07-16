@@ -40,6 +40,8 @@ Perhaps you're an experienced programmer and can see better ways to accomplish t
 
 Maybe there are new features you think would be great, or you wonder why there isn't better error handling.
 
+Maybe it should optionally output JSON or XML.
+
 Perhaps you want to go all out and parse encrypted (locked) Across Lite puzzles too. There is information on the web about how to decrypt them.
 
 I'll review your code before it's integrated into the main branch, so be as brave as you like. There's an automatic build that happens on the server each time you submit code, so you'll know right away if you broke the build.
