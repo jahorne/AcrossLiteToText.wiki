@@ -70,8 +70,7 @@ The rest of the future depends on you.
 
 **PLEASE RESPECT THE COPYRIGHTS ON PUBLISHED CROSSWORDS.**
 
-> [!Note]
-> You need permission from the rights holders for most public and for all commercial uses.
+You need permission from the rights holders for most public and for all commercial uses.
 
 AcrossLiteToText is released under a [GNU General Public License v3.0 license](https://github.com/jahorne/AcrossLiteToText/blob/master/LICENSE). It is free software but there are some limitations.
 
