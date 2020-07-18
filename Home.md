@@ -32,7 +32,7 @@ XmlWriter writer = XmlWriter.Create(xmlFileName, settings);
 puz.Xml.Save(writer);
 ```
 
-Details about the XML format is on [the next page](https://github.com/jahorne/AcrossLiteToText/wiki/AcrossLite-to-XML).
+Details about the XML format are on [the next page](https://github.com/jahorne/AcrossLiteToText/wiki/AcrossLite-to-XML).
 
 ## Using the command-line utility
 
