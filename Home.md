@@ -20,9 +20,17 @@ and then output its Text:
 File.WriteAllLines(textFileName, puz.Text, puz.AnsiEncoding);
 ```
 
+As of version 2.0, XML files are also generated with richer information:
+
+```c#
+XmlDocument doc = puz.Xml;
+```
+
+Program.cs shows how to write the file to disk, using various options. Details on the generated XML are on [the next page](https://github.com/jahorne/AcrossLiteToText/wiki/AcrossLite-to-XML).
+
 ## Using the command-line utility
 
-The first parameter is a file or folder to convert. The optional second parameter specifies a folder to write the text files into. You'll be prompted if parameters are not supplied.
+The first parameter is a file or folder to convert. The optional second parameter specifies a folder to write the text and XML files into. You'll be prompted if parameters are not supplied. There is currently no option to specify just text or just XML. You get both.
 
 ## Some notes on Across Lite
 
