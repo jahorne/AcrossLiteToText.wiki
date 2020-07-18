@@ -11,7 +11,7 @@ This .Net Core console app, written entirely in C#, is a handy command-line util
 Using those functions is simple: create a Puzzle object:
 
 ```c#
-Puzzle puz = new Puzzle(File.ReadAllBytes(puzFile.FullName));
+Puzzle puz = new Puzzle(File.ReadAllBytes(puzFileName));
 ```
 
 and then output its Text:
@@ -20,13 +20,19 @@ and then output its Text:
 File.WriteAllLines(textFileName, puz.Text, puz.AnsiEncoding);
 ```
 
-As of version 2.0, XML files are also generated with richer information:
+As of version 2.0, XML files (with richer content) are also created:
 
 ```c#
 XmlDocument doc = puz.Xml;
+
+// Write to a file. Here are the settings we use:
+
+XmlWriterSettings settings = new XmlWriterSettings { Indent = true, Encoding = Encoding.UTF8 };
+XmlWriter writer = XmlWriter.Create(xmlFileName, settings);
+puz.Xml.Save(writer);
 ```
 
-Program.cs shows how to write the file to disk, using various options. Details on the generated XML are on [the next page](https://github.com/jahorne/AcrossLiteToText/wiki/AcrossLite-to-XML).
+Details about the XML format is on [the next page](https://github.com/jahorne/AcrossLiteToText/wiki/AcrossLite-to-XML).
 
 ## Using the command-line utility
 
@@ -44,15 +50,15 @@ There is some [useful documentation here](https://code.google.com/archive/p/puz/
 
 ## How *you* can help
 
-If you care about crosswords, and you either know or would like to learn C#, this is a great project for you to participate in. Create a branch, make your edits, and submit a pull request.
+If you care about crosswords, and you either know or would like to learn C#, this is a great project for you to participate in. Fork your own branch, make your edits, and submit a pull request.
 
-There are some simple and obvious missing features. Notably, the user interface is poor. It would be great to make it more user friendly.
+There are some simple and obvious missing features. Notably, the user interface is poor. It would be great to make it friendlier.
 
 Perhaps you're an experienced programmer and can see better ways to accomplish the core features.
 
 Maybe there are new features you think would be great, or you wonder why there isn't better error handling.
 
-Maybe it should optionally output JSON or XML.
+Maybe it should optionally output JSON.
 
 Perhaps you want to go all out and parse encrypted (locked) Across Lite puzzles too. There is information on the web about how to decrypt them.
 
@@ -74,7 +80,7 @@ I will update this wiki as questions or ideas come up.
 
 For programmers unfamiliar with [Visual Studio or Visual Studio Code](https://visualstudio.microsoft.com/), I'll provide step-by-step details so you can sync, compile, and run it on your computer. If you're on a PC or Mac, Visual Studio is probably easier, but if you're already familiar with Visual Studio Code, that's a great coding environment too. Otherwise, use whatever editor you like. (Separate installation of the [.Net Core runtime](https://dotnet.microsoft.com/download/dotnet-core/3.1 ".Net Core runtime") may be required.)
 
-Eventually, I expect to publish the binaries as well, so you won't have to build the files yourself.
+I expect eventually to publish the binaries as well, so you won't have to build the files yourself.
 
 The rest of the future depends on you.
 
