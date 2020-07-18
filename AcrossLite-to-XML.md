@@ -2,12 +2,12 @@ As of version 2.0, XML files are created along with the standard text files.
 
 Text files have a format [defined by LitSoft](https://www.litsoft.com/across/docs/AcrossTextFormat.pdf). You can take the generated text file, open it with Across Lite, and get back the same .puz file you started with.
 
-There is no standard for XML files. (XWord info defines something called XPF. XML files here are similar to but not identical to XPF.) XML has advantages over text files:
+There is no standard for XML files. (XWord info defines something called XPF. XML files here are similar to XPF.) XML has advantages over text files:
 
 1. The data is structured, and in a common way that any computer language can parse.
-1. It contain more information. In particular clues have numbers and answers.
-1. There are binary indicators about whether grids have circles or rebus entries.
-1. Rebus entries are untangled so complete answer words are shown.
+1. More information is available. In particular clues have numbers and answers.
+1. Binary indicators show whether grids have circles or rebus entries.
+1. Rebus elements are untangled so complete answer words are shown.
 
 ```xml
 <Crossword>
@@ -39,7 +39,7 @@ There is no standard for XML files. (XWord info defines something called XPF. XM
 </Crossword>
 ```
 
-If HasCircles near the bottom of the file is true, then some of the letters in the Grid will be lower-case, indicating the location of the circles.
+If HasCircles near the bottom of the file is true, then some of the letters in the Grid will be lower-case, indicating the circle locations.
 
 If IsRebus is true, the file will also contain one or more RebusCodes that explain how to interpret the rebus keys (usually single-digit integers, unless there are more than 10.)
 
