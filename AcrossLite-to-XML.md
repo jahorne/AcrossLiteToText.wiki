@@ -39,4 +39,18 @@ There is no standard for XML files. (XWord info defines something called XPF. XM
 </Crossword>
 ```
 
-(more coming...)
+If HasCircles near the bottom of the file is true, then some of the letters in the Grid will be lower-case, indicating the location of the circles.
+
+If IsRebus is true, the file will also contain one or more RebusCodes that explain how to interpret the rebus keys (usually single-digit integers, unless there are more than 10.)
+
+```xml
+<IsRebus>true</IsRebus>
+<RebusCodes>
+  <RebusCode>0:WINTER:W;</RebusCode>
+  <RebusCode>1:SPRING:S;</RebusCode>
+  <RebusCode>2:SUMMER:S;</RebusCode>
+  <RebusCode>3:FALL:F;</RebusCode>
+</RebusCodes>
+```
+
+The last letter in the RebusCode is the single character that Across Lite will accept as correct if you don't bother to entire the entire rebus string.
