@@ -9,4 +9,34 @@ There is no standard for XML files. (XWord info defines something called XPF. XM
 1. There are binary indicators about whether grids have circles or rebus entries.
 1. Rebus entries are untangled so clues are associated with the complete answer words.
 
-(more to come...)
+```xml
+<Crossword>
+  <Title>NY Times, Fri, Jul 13, 2012</Title>
+  <Author>Jim Horne and Jeff Chen / Will Shortz</Author>
+  <Copyright>© 2012, The New York Times</Copyright>
+  <Size>
+    <Rows>15</Rows>
+    <Cols>15</Cols>
+  </Size>
+  <Grid>
+    <Row>..STIFLEAYAWN..</Row>
+    <Row>.NOHOLDSBARRED.</Row>
+    <Row>BUSINESSASUSUAL</Row>
+    ...
+  </Grid>
+  <Across>
+    <Clue Number="1" Answer="STIFLEAYAWN">Attempt to appear alert, say</Clue>
+    <Clue Number="12" Answer="NOHOLDSBARRED">Unregulated</Clue>
+    <Clue Number="14" Answer="BUSINESSASUSUAL">The same old, same old</Clue>
+    ...
+  </Across>
+  <Down>
+    <Clue Number="1" Answer="SOSAD">"My heart bleeds"</Clue>
+    ...
+  </Down>
+  <HasCircles>false</HasCircles>
+  <IsRebus>false</IsRebus>
+</Crossword>
+```
+
+(more coming...)
