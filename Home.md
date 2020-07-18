@@ -10,11 +10,15 @@ This .Net Core console app, written entirely in C#, is a handy command-line util
 
 Using those functions is simple: create a Puzzle object:
 
-`Puzzle puz = new Puzzle(File.ReadAllBytes(puzFile.FullName));`
+```c#
+Puzzle puz = new Puzzle(File.ReadAllBytes(puzFile.FullName));
+```
 
 and then output its Text:
 
-`File.WriteAllLines(textFileName, puz.Text, puz.AnsiEncoding);`
+```c#
+File.WriteAllLines(textFileName, puz.Text, puz.AnsiEncoding);
+```
 
 ## Using the command-line utility
 
