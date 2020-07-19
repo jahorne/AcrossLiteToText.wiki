@@ -2,7 +2,7 @@ As of version 2.0, XML files are created along with the standard text files.
 
 Text files have a format [defined by LitSoft](https://www.litsoft.com/across/docs/AcrossTextFormat.pdf). You can take the generated text file, open it with Across Lite, and get back the same .puz file you started with.
 
-There is no standard for XML files. (XWord info defines something called XPF. XML files here are similar to XPF.) XML has advantages over text files:
+There is no standard for XML files. (XML files here are similar to XPF defined in XWord Info.) XML has advantages over text files:
 
 1. The data is structured, and in a common way that any computer language can parse.
 1. More information is available. In particular clues have numbers and answers.
