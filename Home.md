@@ -86,7 +86,7 @@ Where are the automated tests? So far, there aren't any. Hey, that's something e
 
 ## How to get this handy utility
 
-For now, I'm not making the compiled program available, so if you want to use it, you have to download and build it yourself. That's my lure to get programmers involved. The utility works fine as is, but over time, I plan to make more XWord Info components open source, and I hope to use this project to build up a community of interested developers.
+The binaries are available under Releases, but I encourage you to download and build it yourself. That's my lure to get programmers involved. The utility works fine as is, but over time, I plan to make more XWord Info components open source, and I hope to use this project to build up a community of interested developers.
 
 ## The Future
 
