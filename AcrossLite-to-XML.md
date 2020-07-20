@@ -2,12 +2,16 @@ As of version 2.0, XML files are created along with the standard text files.
 
 Text files have a format [defined by LitSoft](https://www.litsoft.com/across/docs/AcrossTextFormat.pdf). You can take the generated text file, open it with Across Lite, and get back the same .puz file you started with.
 
-There is no standard for XML files. (XML files here are similar to XPF defined in XWord Info.) XML has advantages over text files:
+There is no standard for XML files. (The format here is not identical to XPF defined in XWord Info.) XML has advantages over text files:
 
 1. The data is structured, and in a common way that any computer language can parse.
 1. More information is available. In particular clues have numbers and answers.
 1. Binary indicators show whether grids have circles or rebus entries.
 1. Rebus elements are untangled so complete answer words are shown.
+
+## Single puzzle XML
+
+If a single .puz file is converted, the XML looks like this:
 
 ```xml
 <Crossword>
@@ -54,3 +58,20 @@ If IsRebus is true, the file will also contain one or more RebusCodes that expla
 ```
 
 The last letter in the RebusCode is a single character that Across Lite will accept as correct if you don't bother to enter the entire rebus string.
+
+## Multiple crosswords in a single XML file
+
+If you convert multiple puzzles by specifying a "from" folder, separate text files are created, but all the XML gets merged into a single file:
+
+```xml
+<Crosswords>
+  <Crossword>
+    <Title>NY Times, Fri, Jul 13, 2012</Title>
+    <Author>Jim Horne and Jeff Chen / Will Shortz</Author>
+    ...
+  </Crossword>
+  <Crossword>
+    ..
+  </Crossword>
+</Crosswords>
+```
