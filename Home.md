@@ -23,20 +23,34 @@ File.WriteAllLines(textFileName, puz.Text, puz.AnsiEncoding);
 As of version 2.0, XML files (with richer content) are also created:
 
 ```c#
-XmlDocument doc = puz.Xml;
 
-// Write to a file. Here are the settings we use:
+// Get an object that can be serialized directly to XML:
+
+Crossword crossword = puz.CrosswordObject;
+
+// Or create an intermediate XmlDocument so you can, say, add a comment:
 
 XmlWriterSettings settings = new XmlWriterSettings { Indent = true, Encoding = Encoding.UTF8 };
-XmlWriter writer = XmlWriter.Create(xmlFileName, settings);
-puz.Xml.Save(writer);
+XmlWriter writer = XmlWriter.Create(xmlFilePath, settings);
+XmlDocument doc = Utilities.SerializeToXmlDocument(crossword);
+XmlComment xmlComment = doc.CreateComment(comment);
+doc.InsertBefore(xmlComment, doc.DocumentElement);
+doc.Save(writer);
 ```
 
 Details about the XML format are on [the next page](https://github.com/jahorne/AcrossLiteToText/wiki/AcrossLite-to-XML).
 
 ## Using the command-line utility
 
-The first parameter is a file or folder to convert. The optional second parameter specifies a folder to write the text and XML files into. You'll be prompted if parameters are not supplied. There is currently no option to specify just text or just XML. You get both.
+**AcrossLiteToText _from to XmlFilename_**
+
+The first parameter is a file or folder to convert.
+
+The optional second parameter specifies a folder to write the text and XML files into.
+
+A third parameter lets you specify a single XML filename in the "to" folder.
+
+You'll be prompted if parameters are not supplied.
 
 ## Some notes on Across Lite
 
