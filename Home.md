@@ -2,7 +2,7 @@
 
 [![XWord Info](https://www.xwordinfo.com/images/XwiSocial.jpg "XWord Info")](https://www.xwordinfo.com "XWord Info")
 
-## Crossword: Across Lite .puz to text file converter
+## Crossword: Across Lite .puz to text and XML
 
 Since 2007, [XWord Info](https://www.xwordinfo.com/) has been parsing Across Lite .puz files from the New York Times to build up a database of historical and statistical information. It is by far the most complete and most accurate archive of NYT crossword data anywhere (including at the Times!)
 
