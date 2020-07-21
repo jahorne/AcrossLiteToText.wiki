@@ -54,9 +54,7 @@ You'll be prompted if parameters are not supplied.
 
 ## Some notes on Across Lite
 
-There are some rare Across Lite .puz files that cannot be fully represented by text files alone. The intention here is that correct text files will be generated for every puzzle that *does* have a possible legit text representation.
-
-Across Lite cannot represent many common crossword elements such as shaded squares, italicized clues, colors, images, etc. It also cannot handle Acrostics or other non-standard forms.
+There are some rare Across Lite .puz files that cannot be fully represented by text files alone. Also, Across Lite cannot represent many common crossword elements such as shaded squares, italicized clues, colors, images, etc. It also cannot handle Acrostics or other non-standard forms.
 
 Here's the [official LitSoft documentation](https://www.litsoft.com/across/docs/AcrossTextFormat.pdf) on the Across Lite text format.
 
@@ -92,9 +90,7 @@ The binaries are available under Releases, but I encourage you to download and b
 
 I will update this wiki as questions or ideas come up.
 
-For programmers unfamiliar with [Visual Studio or Visual Studio Code](https://visualstudio.microsoft.com/), I'll provide step-by-step details so you can sync, compile, and run it on your computer. If you're on a PC or Mac, Visual Studio is probably easier, but if you're already familiar with Visual Studio Code, that's a great coding environment too. Otherwise, use whatever editor you like. (Separate installation of the [.Net Core runtime](https://dotnet.microsoft.com/download/dotnet-core/3.1 ".Net Core runtime") may be required.)
-
-I expect eventually to publish the binaries as well, so you won't have to build the files yourself.
+For programmers unfamiliar with [Visual Studio or Visual Studio Code](https://visualstudio.microsoft.com/), I'll provide step-by-step details so you can sync, compile, and run it on your computer. (Separate installation of the [.Net Core runtime](https://dotnet.microsoft.com/download/dotnet-core/3.1 ".Net Core runtime") may be required.)
 
 The rest of the future depends on you.
 
