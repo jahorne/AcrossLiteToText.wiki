@@ -71,7 +71,7 @@ If you convert multiple puzzles by specifying a "from" folder, separate text fil
     ...
   </Crossword>
   <Crossword>
-    ..
+    ...
   </Crossword>
 </Crosswords>
 ```
