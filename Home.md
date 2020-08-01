@@ -1,6 +1,6 @@
 # Welcome to the AcrossLiteToText wiki!
 
-[![XWord Info](https://www.xwordinfo.com/images/XwiSocial.jpg "XWord Info")](https://www.xwordinfo.com "XWord Info")
+[![XWord Info](https://www.xwordinfo.com/images/XwiSocial2.jpg "XWord Info")](https://www.xwordinfo.com "XWord Info")
 
 ## Crossword: Across Lite .puz to text and XML
 
