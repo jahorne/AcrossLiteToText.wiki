@@ -2,7 +2,7 @@ As of version 2.0, XML files are created along with the standard text files.
 
 Text files have a format [defined by LitSoft](https://www.litsoft.com/across/docs/AcrossTextFormat.pdf). You can take the generated text file, open it with Across Lite, and get back the same .puz file you started with.
 
-There is no standard for XML files. (The format here is very similar to XPF defined in XWord Info.) XML has advantages over text files:
+There is no standard for XML files. (The format here is similar to XPF defined in XWord Info.) XML has advantages over text files:
 
 1. The data is structured, and in a common way that any computer language can parse.
 1. More information is available. In particular clues have numbers and answers.
@@ -45,19 +45,12 @@ If a single .puz file is converted, the XML looks like this:
 
 If HasCircles near the bottom of the file is true, then some of the letters in the Grid will be lower-case, indicating the circle locations.
 
-If IsRebus is true, the file will also contain one or more RebusCodes that explain how to interpret the rebus keys (usually single-digit integers, unless there are more than 10.)
+If IsRebus is true, that element will also contain one or more Codes that explain how to interpret the rebus keys (usually single-digit integers, unless there are more than 10.)
 
 ```xml
-  <IsRebus>true</IsRebus>
-  <RebusCodes>
-    <RebusCode>0:WINTER:W;</RebusCode>
-    <RebusCode>1:SPRING:S;</RebusCode>
-    <RebusCode>2:SUMMER:S;</RebusCode>
-    <RebusCode>3:FALL:F;</RebusCode>
-  </RebusCodes>
+  <IsRebus Codes="0:OPEL:O;1:FORD:F;2:KIA:K;3:AUDI:A">true</IsRebus>
 ```
-
-The last letter in the RebusCode is a single character that Across Lite will accept as correct if you don't bother to enter the entire rebus string.
+The first part of each Code is the grid key. That's followed by the expanded rebus string. The last part is a single character that Across Lite will accept as correct if you don't bother to enter the entire rebus string.
 
 ## Multiple crosswords in a single XML file
 
