@@ -26,12 +26,6 @@ A third parameter lets you specify a single XML filename in the "to" folder.
 
 You'll be prompted if parameters are not supplied.
 
-## Some notes on Across Lite
-
-There are some rare Across Lite .puz files that cannot be fully represented by text files alone. Also, Across Lite cannot represent many common crossword elements such as shaded squares, italicized clues, colors, images, etc. It also cannot handle Acrostics or other non-standard forms.
-
-Here's the [official LitSoft documentation](https://www.litsoft.com/across/docs/AcrossTextFormat.pdf) on the Across Lite text format.
-
 There is some [useful documentation here](https://code.google.com/archive/p/puz/wikis/FileFormat.wiki) about the Across Lite binary format. I can't vouch for its accuracy. Logic in the code here is derived from direct examination of the binary files.
 
 ## How *you* can help
@@ -47,6 +41,8 @@ Maybe there are new features you think would be great, or you wonder why there i
 Maybe it should optionally output JSON. _Update: Contributor charberg has now added JSON output. Thanks!_
 
 Perhaps you want to go all out and parse encrypted (locked) Across Lite puzzles too. There is information on the web about how to decrypt them.
+
+There is some [useful documentation here](https://code.google.com/archive/p/puz/wikis/FileFormat.wiki) about the Across Lite binary format. I can't vouch for its accuracy. Logic in the code here is derived from direct examination of the binary files.
 
 I'll review your code before it's integrated into the main branch, so be as brave as you like. There's an automatic build that happens on the server each time you submit code, so you'll know right away if you broke the build.
 
