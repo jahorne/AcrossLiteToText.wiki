@@ -1,6 +1,6 @@
-Contributor **charberg** has added Json output as a new feature.
+Contributor **charberg** has added Json output as a new feature in version 2.3.
 
-When a single .puz file is converted, it looks like this:
+As with XML, there is no standard Json representation for crosswords, but this format makes parsing easy. When a single .puz file is converted, it looks like this:
 
 ```js
 {
