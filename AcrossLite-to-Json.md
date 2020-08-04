@@ -16,16 +16,24 @@ When a single .puz file is converted, it looks like this:
 }
 ```
 
-When multiple .puz files are processed, they are all combined into a single file, similar to XML works. In the JSON case, the file is an array of objects like this:
+When multiple .puz files are processed, they are all combined into a single file, similar to how XML works. In the JSON case, the file is an array of objects like this:
 
 ```js
 [{
   "Title":"NY Times, Sun, Jul 19, 2020 DOUBLES PLAY",
-  "Author":"Wyna Liu / Will Shortz","Copyright":"2020, The New York Times",
+  "Author":"Wyna Liu / Will Shortz",
+  "Copyright":"2020, The New York Times",
   "Size":{"Rows":21,"Cols":21},
+  "Grid":[{"Row": "..."
   ...
 },
 {
   ...
 }]
+```
+
+Json (JavaScript Object Notation) can be used in many languages (including C#) but JavaScript makes it simple:
+
+```js
+var obj = JSON.parse(theData);
 ```
