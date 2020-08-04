@@ -3,8 +3,7 @@ Contributor **charberg** has added Json output as a new feature in version 2.3. 
 ```c#
 // Create the puz object as before. Then:
 
-Crossword crossword = puz.CrosswordObject;
-string json = JsonSerializer.Serialize(crossword);
+string json = JsonSerializer.Serialize(puz.CrosswordObject);
 File.WriteAllText(jsonPath, json);
 ```
 
