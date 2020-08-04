@@ -1,9 +1,9 @@
-Contributor **charberg** has added Json output as a new feature. We'll update this page when this arrives in an official release.
+Contributor **charberg** has added Json output as a new feature.
 
-All puzzles in a folder are combined into a single Json array. Here's a sample of what it looks like:
+When a single .puz file is converted, it looks like this:
 
 ```js
-[{
+{
   "Title":"NY Times, Thu, Jan 30, 2020",
   "Author":"Emily Carroll / Will Shortz",
   "Copyright":"\u00A9 2020, The New York Times",
@@ -13,7 +13,19 @@ All puzzles in a folder are combined into a single Json array. Here's a sample o
   "NotePad":"In the print version of this puzzle, ...",
   "HasCircles":false,
   "IsRebus":{"Codes":"0:IT:I;1:COLD:C;2:COOL:C;3:WARM:W;4:HOT:H;5:ME:M","IsRebus":true}
+}
+```
+
+When multiple .puz files are processed, they are all combined into a single file, similar to XML works. In the JSON case, the file is an array of objects like this:
+
+```js
+[{
+  "Title":"NY Times, Sun, Jul 19, 2020 DOUBLES PLAY",
+  "Author":"Wyna Liu / Will Shortz","Copyright":"2020, The New York Times",
+  "Size":{"Rows":21,"Cols":21},
+  ...
 },
-{ ... }
-]
+{
+  ...
+}]
 ```
