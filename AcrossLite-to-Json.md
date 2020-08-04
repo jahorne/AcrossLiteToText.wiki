@@ -1,4 +1,12 @@
-Contributor **charberg** has added Json output as a new feature in version 2.3.
+Contributor **charberg** has added Json output as a new feature in version 2.3. Here's how to create the Json file:
+
+```c#
+// Create the puz object as before. Then:
+
+Crossword crossword = puz.CrosswordObject;
+string json = JsonSerializer.Serialize(crossword);
+File.WriteAllText(jsonPath, json);
+```
 
 As with XML, there is no standard Json representation for crosswords, but this format makes parsing easy. When a single .puz file is converted, it looks like this:
 
