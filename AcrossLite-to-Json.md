@@ -2,7 +2,7 @@ Contributor **charberg** has added Json output as a new feature. We'll update th
 
 All puzzles in a folder are combined into a single Json array. Here's a sample of what it looks like:
 
-```json-object
+```js
 [{
   "Title":"NY Times, Thu, Jan 30, 2020",
   "Author":"Emily Carroll / Will Shortz",
