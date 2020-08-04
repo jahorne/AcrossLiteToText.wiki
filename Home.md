@@ -22,7 +22,7 @@ The first parameter is a file or folder to convert.
 
 The optional second parameter specifies a folder to write the text and XML files into.
 
-A third parameter lets you specify a single XML filename in the "to" folder.
+A third parameter lets you specify a single filename in the "to" folder for both XML and Json.
 
 You'll be prompted if parameters are not supplied.
 
