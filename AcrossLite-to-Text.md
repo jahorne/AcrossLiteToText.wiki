@@ -1,3 +1,10 @@
+
+## Some notes on Across Lite
+
+There are some rare Across Lite .puz files that cannot be fully represented by text files alone. Also, Across Lite cannot represent many common crossword elements such as shaded squares, italicized clues, colors, images, etc. It also cannot handle Acrostics or other non-standard forms.
+
+Here's the [official LitSoft documentation](https://www.litsoft.com/across/docs/AcrossTextFormat.pdf) on the Across Lite text format.
+
 Converting an Across Lite file to text is easy. You just need the full path to the .puz file:
 
 ```c#
