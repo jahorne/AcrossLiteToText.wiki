@@ -70,7 +70,7 @@ Perhaps you're an experienced programmer and can see better ways to accomplish t
 
 Maybe there are new features you think would be great, or you wonder why there isn't better error handling.
 
-Maybe it should optionally output JSON.
+Maybe it should optionally output JSON. _Update: Contributor charberg has now added JSON output. Thanks!_
 
 Perhaps you want to go all out and parse encrypted (locked) Across Lite puzzles too. There is information on the web about how to decrypt them.
 
