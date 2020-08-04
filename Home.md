@@ -2,43 +2,17 @@
 
 [![XWord Info](https://www.xwordinfo.com/images/XwiSocial2.jpg "XWord Info")](https://www.xwordinfo.com "XWord Info")
 
-## Crossword: Across Lite .puz to text and XML
+## Crossword: Across Lite .puz to text, to XML, and to Json
 
 Since 2007, [XWord Info](https://www.xwordinfo.com/) has been parsing Across Lite .puz files from the New York Times to build up a database of historical and statistical information. It is by far the most complete and most accurate archive of NYT crossword data anywhere (including at the Times!)
 
 This .Net Core console app, written entirely in C#, is a handy command-line utility for anyone dealing with .puz files. More importantly, it demonstrates two essential functions: cracking the binary format of Across Lite, and organizing the resulting data in the correct format for a valid text file. That text file can then be edited, opened in Across Lite, and saved as an updated .puz file.
 
-Using those functions is simple: create a Puzzle object:
+For details, see [Across Lite to text](https://github.com/jahorne/AcrossLiteToText/wiki/AcrossLite-to-Text)
 
-```c#
-Puzzle puz = new Puzzle(File.ReadAllBytes(puzFileName));
-```
+As of version 2.0, XML files (with richer content) can also be created. Details at [Across Lite to XML](https://github.com/jahorne/AcrossLiteToText/wiki/AcrossLite-to-XML).
 
-and then output its Text:
-
-```c#
-File.WriteAllLines(textFileName, puz.Text, puz.AnsiEncoding);
-```
-
-As of version 2.0, XML files (with richer content) are also created:
-
-```c#
-
-// Get an object that can be serialized directly to XML:
-
-Crossword crossword = puz.CrosswordObject;
-
-// Or create an intermediate XmlDocument so you can, say, add a comment:
-
-XmlWriterSettings settings = new XmlWriterSettings { Indent = true, Encoding = Encoding.UTF8 };
-XmlWriter writer = XmlWriter.Create(xmlFilePath, settings);
-XmlDocument doc = Utilities.SerializeToXmlDocument(crossword);
-XmlComment xmlComment = doc.CreateComment(comment);
-doc.InsertBefore(xmlComment, doc.DocumentElement);
-doc.Save(writer);
-```
-
-Details about the XML format are on [the next page](https://github.com/jahorne/AcrossLiteToText/wiki/AcrossLite-to-XML).
+Version 2.3 added [Json files](https://github.com/jahorne/AcrossLiteToText/wiki/AcrossLite-to-Json) as well.
 
 ## Using the command-line utility
 
@@ -90,7 +64,7 @@ The binaries are available under Releases, but I encourage you to download and b
 
 I will update this wiki as questions or ideas come up.
 
-For programmers unfamiliar with [Visual Studio or Visual Studio Code](https://visualstudio.microsoft.com/), I'll provide step-by-step details so you can sync, compile, and run it on your computer. (Separate installation of the [.Net Core runtime](https://dotnet.microsoft.com/download/dotnet-core/3.1 ".Net Core runtime") may be required.)
+If there is interest, I'll add details for using [Visual Studio or Visual Studio Code](https://visualstudio.microsoft.com/), so you can fork, compile, and run it on your computer. (Separate installation of the [.Net Core runtime](https://dotnet.microsoft.com/download/dotnet-core/3.1 ".Net Core runtime") may be required.)
 
 The rest of the future depends on you.
 
