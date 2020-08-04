@@ -15,8 +15,7 @@ As with XML, there is no standard Json representation for crosswords, but this f
   "Author":"Emily Carroll / Will Shortz",
   "Copyright":"\u00A9 2020, The New York Times",
   "Size":{"Rows":15,"Cols":15},
-  "Grid":[
-    {"Row":"0COUPLE.GATEWAY"},{"Row":"SUBTLER.ONELOVE"},{"Row":"ARIZONA.1SHOWER"}, ... ],
+  "Grid":[{"Row":"0COUPLE.GATEWAY"},{"Row":"SUBTLER.ONELOVE"},{"Row":"ARIZONA.1SHOWER"}, ... ],
   "NotePad":"In the print version of this puzzle, ...",
   "HasCircles":false,
   "IsRebus":{"Codes":"0:IT:I;1:COLD:C;2:COOL:C;3:WARM:W;4:HOT:H;5:ME:M","IsRebus":true}
