@@ -1,0 +1,1 @@
+Contributor **charberg** is adding Json output as a new feature. We'll update this page when this arrives in an official release.
